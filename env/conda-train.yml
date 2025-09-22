@@ -1,0 +1,13 @@
+name: train-env
+channels:
+  - conda-forge
+dependencies:
+  - python=3.10
+  - scikit-learn
+  - joblib
+  - pip
+  - pip:
+      - azure-ai-ml
+      - azure-identity
+      - mlflow>=2.9.0
+      - azureml-mlflow>=1.54.0

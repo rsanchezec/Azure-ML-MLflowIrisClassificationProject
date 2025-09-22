@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+pip-wheel-metadata/
+.ipynb_checkpoints/
+.env
+outputs/
+artifacts/
+mlruns/
